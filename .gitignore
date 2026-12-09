@@ -1,0 +1,6 @@
+# Fichiers locaux / temporaires
+.idea/
+.phpactor.json
+tags
+*.swp
+.DS_Store
